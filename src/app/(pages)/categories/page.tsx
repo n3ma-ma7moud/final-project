@@ -19,7 +19,7 @@ export default async function CategoriesPage() {
           {categories.map((category) => (
             <div
               key={category._id}
-              className="relative aspect-[3/4] rounded-2xl overflow-hidden group border border-gray-100 cursor-pointer shadow-sm hover:shadow-xl transition-all duration-500"
+              className="relative aspect-3/4 rounded-2xl overflow-hidden group border border-gray-100 cursor-pointer shadow-sm hover:shadow-xl transition-all duration-500"
             >
               {/* Background Image */}
               <Image
